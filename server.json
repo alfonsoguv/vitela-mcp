@@ -3,8 +3,21 @@
   "name": "ai.vitela/cotizadas",
   "title": "Vitela: company accounts worldwide",
   "description": "Annual accounts in euros for 25,000+ listed and private companies, 100+ countries. Free, read-only.",
-  "version": "1.2.0",
+  "version": "3.0.0",
   "websiteUrl": "https://vitela.ai/en/mcp/",
+  "repository": {
+    "url": "https://github.com/alfonsoguv/vitela-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://vitela.ai/vitela-96.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "96x96"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
