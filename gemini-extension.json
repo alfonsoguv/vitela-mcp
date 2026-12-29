@@ -1,6 +1,6 @@
 {
   "name": "vitela",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Annual accounts of 25,000+ companies in about 120 countries, from official filings: income statement, balance sheet, cash flow, ratios and rankings, in euros. Free, read-only, no key.",
   "mcpServers": {
     "vitela": {
