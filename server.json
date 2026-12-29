@@ -9,15 +9,6 @@
     "url": "https://github.com/alfonsoguv/vitela-mcp",
     "source": "github"
   },
-  "icons": [
-    {
-      "src": "https://vitela.ai/vitela-96.png",
-      "mimeType": "image/png",
-      "sizes": [
-        "96x96"
-      ]
-    }
-  ],
   "remotes": [
     {
       "type": "streamable-http",

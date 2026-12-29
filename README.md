@@ -1,7 +1,5 @@
 # Vitela: company accounts worldwide (MCP server)
 
-[![Vitela MCP connector](https://glama.ai/mcp/connectors/ai.vitela/cotizadas/badges/score.svg)](https://glama.ai/mcp/connectors/ai.vitela/cotizadas)
-
 Vitela gives an AI assistant the **annual accounts of more than 25,000 companies in about 120 countries**, taken from official filings: income statement, balance sheet, cash flow, ratios and rankings, in euros.
 
 ```text
@@ -9,7 +7,7 @@ https://vitela.ai/mcp
 ```
 
 - Remote server, Streamable HTTP. **Free, read-only, no account and no API key.**
-- In the official MCP Registry as `ai.vitela/cotizadas`.
+- In the official MCP Registry as `ai.vitela/cotizadas`, in [Claude's connector directory](https://claude.ai/directory/vitela) and on [Glama](https://glama.ai/mcp/connectors/ai.vitela/cotizadas).
 - Documentation: <https://vitela.ai/en/mcp/> · Every company also has a public page on <https://vitela.ai/en/>.
 
 The server is hosted and its code is not public. This repository holds what you need to use it: this guide, a Claude Code plugin with a skill, a Gemini CLI extension and the registry record.
@@ -98,6 +96,8 @@ SEC EDGAR for the United States and foreign companies that file there; ESEF repo
 - Coverage is uneven. Germany, Japan, India and Switzerland are thin, and most unlisted companies are missing. If a company is not in the database, the server says so.
 - Where accounts are published only as PDF, figures are extracted from the document and kept only if the statements add up.
 - All users share one request limit per minute. If you reach it, wait a minute.
+
+**What it sends:** nothing runs on your computer. The skill is plain text. When the assistant calls a tool, the arguments of that call (for example, a company name, a country and a year) go to `https://vitela.ai/mcp` over HTTPS and the accounts come back. Nothing else is sent, and there is no other destination.
 
 **Privacy:** the server keeps no record of what you ask or of IP addresses. It only counts how often each tool is used. See the [privacy policy](https://vitela.ai/en/privacidad/) and the [terms of use](https://vitela.ai/en/aviso-legal/).
 
