@@ -1,0 +1,22 @@
+{
+  "name": "vitela",
+  "displayName": "Vitela",
+  "version": "1.0.0",
+  "description": "Annual accounts of 25,000+ companies in about 120 countries, from official filings: income statement, balance sheet, cash flow, ratios and rankings, in euros. Free, read-only, no key.",
+  "author": {
+    "name": "Vitela",
+    "url": "https://vitela.ai"
+  },
+  "homepage": "https://vitela.ai/en/mcp/",
+  "privacyPolicyUrl": "https://vitela.ai/en/privacidad/",
+  "repository": "https://github.com/alfonsoguv/vitela-mcp",
+  "license": "MIT",
+  "keywords": [
+    "annual accounts",
+    "financial statements",
+    "company data",
+    "xbrl",
+    "rankings",
+    "mcp"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "vitela-mcp",
+  "description": "The Vitela plugin: a skill for company accounts plus the remote Vitela MCP server.",
+  "owner": {
+    "name": "Vitela",
+    "url": "https://vitela.ai"
+  },
+  "plugins": [
+    {
+      "name": "vitela",
+      "source": "./",
+      "description": "Annual accounts of 25,000+ companies in about 120 countries, from official filings: income statement, balance sheet, cash flow, ratios and rankings, in euros. Free, read-only, no key.",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "company-data",
+        "mcp"
+      ]
+    }
+  ]
+}
